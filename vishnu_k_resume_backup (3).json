@@ -1,0 +1,56 @@
+{
+  "name": "Vishnu K",
+  "role": "B.Tech Artificial Intelligence & Data Science Student",
+  "email": "vishnuk.aids@example.com",
+  "phone": "+91 98765 43210",
+  "location": "Coimbatore, Tamil Nadu, India",
+  "linkedin": "",
+  "github": "",
+  "summary": "Motivated first-year B.Tech AI & Data Science student at Nehru Institute of Technology with foundational skills in C programming, HTML, and problem-solving. Passionate about building practical web tools and learning artificial intelligence applications.",
+  "education": [
+    {
+      "degree": "B.Tech in Artificial Intelligence and Data Science",
+      "institution": "Nehru Institute of Technology, Coimbatore",
+      "year": "2026 – 2030",
+      "score": "Pursuing"
+    },
+    {
+      "degree": "Higher Secondary (12th)",
+      "institution": "State Board",
+      "year": "2026",
+      "score": "426 / 600"
+    }
+  ],
+  "skills": [
+    "C Programming",
+    "HTML5",
+    "CSS3",
+    "Basic Python",
+    "GNU Octave",
+    "Problem Solving",
+    "Team Collaboration"
+  ],
+  "projects": [
+    {
+      "title": "Personal Resume Builder Web App",
+      "tech": "HTML, CSS, JavaScript",
+      "desc": "Interactive laptop-friendly resume builder with live A4 preview, JSON data backup/restore, and 1-page PDF export."
+    },
+    {
+      "title": "Nested HTML Lists & Documentation Site",
+      "tech": "HTML5",
+      "desc": "Structured 20-page web assignment demonstrating ordered, unordered, and nested list hierarchies."
+    },
+    {
+      "title": "C Programming Practice Suite",
+      "tech": "C",
+      "desc": "Collection of foundational algorithm and sample-output problem solutions for engineering coursework."
+    }
+  ],
+  "certs": [
+    "Completed JEE (Main) Examination",
+    "Reliance Foundation Undergraduate Scholarship Applicant (Aptitude Test Completed)",
+    "Spoken Tutorial & Infosys Springboard Coursework Learner"
+  ],
+  "languages": "Tamil (Native), English (Conversational / Improving)"
+}
